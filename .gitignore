@@ -12,5 +12,5 @@ node_modules
 
 
 # artifacts de build ( régénérés à chaque indexation )
-data/brick-data.sqlite*
+data/ldraw-data.sqlite*
 excluded-pieces.txt
